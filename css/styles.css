@@ -1,0 +1,134 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Segoe UI', Arial, sans-serif;
+  background: #e8e8e8;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  padding: 20px;
+}
+
+.container {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 14px;
+  max-width: 860px;
+  width: 100%;
+}
+
+/* ── Plan del Día ── */
+.plan-card {
+  background: #4caf50;
+  border-radius: 6px;
+  padding: 24px 28px 28px;
+  position: relative;
+  grid-row: span 2;
+  display: flex;
+  flex-direction: column;
+}
+
+.plan-card h1 {
+  color: white;
+  font-size: 2.1rem;
+  font-weight: 800;
+  text-align: left;
+  margin-bottom: 20px;
+}
+
+.schedule {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.schedule-item {
+  display: grid;
+  grid-template-columns: 60px 1fr;
+  color: white;
+  font-size: 0.97rem;
+}
+
+.schedule-item .time {
+  font-weight: 400;
+}
+
+.schedule-item .activity {
+  font-weight: 700;
+}
+
+/* ── Tarjetas derecha ── */
+.right-card {
+  background: white;
+  border-radius: 6px;
+  padding: 18px 22px;
+  position: relative;
+}
+
+.right-card h2 {
+  color: #4caf50;
+  font-size: 1.35rem;
+  font-weight: 700;
+  text-align: center;
+  margin-bottom: 10px;
+}
+
+.right-card ul {
+  list-style: disc;
+  padding-left: 18px;
+  font-size: 0.85rem;
+  color: #333;
+  line-height: 1.55;
+}
+
+.right-card ul li {
+  margin-bottom: 3px;
+}
+
+/* ── Iconos flotantes ── */
+.plan-card,
+.right-card {
+  overflow: visible;
+}
+
+.right-card {
+  margin-top: 40px;
+}
+
+.icon-top {
+  display: flex;
+  justify-content: center;
+  margin-top: -55px;
+  margin-bottom: 10px;
+}
+
+.icon-top img {
+  width: 65px;
+  height: auto;
+}
+
+/* ── Puntos decorativos ── */
+.corner-dot {
+  width: 13px;
+  height: 13px;
+  border-radius: 50%;
+  position: absolute;
+}
+
+.plan-card .corner-dot {
+  background: #2d2d2d;
+}
+
+.right-card .corner-dot {
+  background: #4caf50;
+}
+
+.corner-dot.tl { top: 12px; left: 12px; }
+.corner-dot.tr { top: 12px; right: 12px; }
+.corner-dot.bl { bottom: 12px; left: 12px; }
+.corner-dot.br { bottom: 12px; right: 12px; }
